@@ -1,0 +1,302 @@
+{
+  "supabase-mcp": {
+    "target_url": "https://supabase.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "neon-mcp": {
+    "target_url": "https://neon.tech",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "postgres-mcp": {
+    "target_url": "https://github.com/modelcontextprotocol/servers",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "upstash-redis-mcp": {
+    "target_url": "https://upstash.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "prisma-mcp": {
+    "target_url": "https://www.prisma.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "mongodb-mcp": {
+    "target_url": "https://www.mongodb.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "qdrant-mcp": {
+    "target_url": "https://qdrant.tech",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "pinecone-mcp": {
+    "target_url": "https://www.pinecone.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "vercel-mcp": {
+    "target_url": "https://vercel.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "cloudflare-mcp": {
+    "target_url": "https://www.cloudflare.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "docker-mcp": {
+    "target_url": "https://www.docker.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "kubernetes-mcp": {
+    "target_url": "https://kubernetes.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "aws-mcp": {
+    "target_url": "https://github.com/awslabs/mcp",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "google-cloud-mcp": {
+    "target_url": "https://firebase.google.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "terraform-mcp": {
+    "target_url": "https://www.terraform.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "modal-mcp": {
+    "target_url": "https://modal.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "playwright-mcp": {
+    "target_url": "https://github.com/microsoft/playwright-mcp",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "firecrawl-mcp": {
+    "target_url": "https://www.firecrawl.dev",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "apify-mcp": {
+    "target_url": "https://apify.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "brave-search-mcp": {
+    "target_url": "https://brave.com/search/api/",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "exa-search-mcp": {
+    "target_url": "https://exa.ai",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "tavily-mcp": {
+    "target_url": "https://tavily.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "browserbase-mcp": {
+    "target_url": "https://www.browserbase.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "puppeteer-mcp": {
+    "target_url": "https://pptr.dev",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "linear-mcp": {
+    "target_url": "https://linear.app",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "notion-mcp": {
+    "target_url": "https://www.notion.so",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "slack-mcp": {
+    "target_url": "https://slack.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "gdrive-mcp": {
+    "target_url": "https://drive.google.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "gmail-mcp": {
+    "target_url": "https://mail.google.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "hubspot-mcp": {
+    "target_url": "https://www.hubspot.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "salesforce-mcp": {
+    "target_url": "https://www.salesforce.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "stripe-mcp": {
+    "target_url": "https://stripe.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "shopify-mcp": {
+    "target_url": "https://shopify.dev",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "resend-mcp": {
+    "target_url": "https://resend.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "paypal-mcp": {
+    "target_url": "https://developer.paypal.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "lemon-squeezy-mcp": {
+    "target_url": "https://www.lemonsqueezy.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "n8n-mcp": {
+    "target_url": "https://n8n.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "zapier-mcp": {
+    "target_url": "https://zapier.com/mcp",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "make-mcp": {
+    "target_url": "https://www.make.com",
+    "affiliate_url": "https://www.make.com/en/register?pc=mcpindex",
+    "program_status": "LIVE_AFFILIATE"
+  },
+  "e2b-sandbox-mcp": {
+    "target_url": "https://e2b.dev",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "perplexity-mcp": {
+    "target_url": "https://www.perplexity.ai",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "figma-mcp": {
+    "target_url": "https://www.figma.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "canva-mcp": {
+    "target_url": "https://www.canva.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "elevenlabs-mcp": {
+    "target_url": "https://elevenlabs.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "replicate-mcp": {
+    "target_url": "https://replicate.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "huggingface-mcp": {
+    "target_url": "https://huggingface.co",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "sentry-mcp": {
+    "target_url": "https://sentry.io",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "datadog-mcp": {
+    "target_url": "https://www.datadoghq.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "grafana-mcp": {
+    "target_url": "https://grafana.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "posthog-mcp": {
+    "target_url": "https://posthog.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "langsmith-mcp": {
+    "target_url": "https://smith.langchain.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "github-mcp": {
+    "target_url": "https://github.com/github/github-mcp-server",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "context7-mcp": {
+    "target_url": "https://context7.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "filesystem-mcp": {
+    "target_url": "https://github.com/modelcontextprotocol/servers",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "memory-mcp": {
+    "target_url": "https://github.com/modelcontextprotocol/servers",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "fetch-mcp": {
+    "target_url": "https://github.com/modelcontextprotocol/servers",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "cursor-ide": {
+    "target_url": "https://www.cursor.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "claude-code": {
+    "target_url": "https://docs.anthropic.com/en/docs/claude-code",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "windsurf-ide": {
+    "target_url": "https://windsurf.com",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  },
+  "cline-vscode": {
+    "target_url": "https://cline.bot",
+    "affiliate_url": "",
+    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+  }
+}
