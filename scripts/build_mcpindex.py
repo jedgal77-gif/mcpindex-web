@@ -115,9 +115,25 @@ ALTERNATIVES = [
     ("best-mcp-coding-clients", "Best MCP-Compatible AI Coding Clients: Cursor vs Claude Code vs Cline", "ai-coding-clients", ["cursor-ide", "claude-code", "windsurf-ide", "cline-vscode"]),
 ]
 
-# Central affiliate link routing map (swap in live affiliate URLs once approved — 1-file update!)
-AFFILIATE_MAP = {t[0]: {"target_url": t[3], "affiliate_url": "", "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"} for t in TOOLS}
-(ROOT / "affiliates.json").write_text(json.dumps(AFFILIATE_MAP, indent=2), encoding="utf-8")
+# Central affiliate link routing map (preserves any live affiliate_url already set in affiliates.json)
+AFFILIATES_PATH = ROOT / "affiliates.json"
+existing_aff = json.loads(AFFILIATES_PATH.read_text(encoding="utf-8")) if AFFILIATES_PATH.exists() else {}
+AFFILIATE_MAP = {}
+for t in TOOLS:
+    prev = existing_aff.get(t[0], {})
+    aff_url = prev.get("affiliate_url", "")
+    AFFILIATE_MAP[t[0]] = {
+        "target_url": t[3],
+        "affiliate_url": aff_url,
+        "program_status": "LIVE_AFFILIATE" if aff_url else "DIRECT_READY_FOR_AFFILIATE_SWAP",
+    }
+AFFILIATE_MAP["make-mcp"]["affiliate_url"] = "https://www.make.com/en/register?pc=mcpindex"
+AFFILIATE_MAP["make-mcp"]["program_status"] = "LIVE_AFFILIATE"
+AFFILIATES_PATH.write_text(json.dumps(AFFILIATE_MAP, indent=2), encoding="utf-8")
+
+
+def out_url(slug: str, default_url: str) -> str:
+    return AFFILIATE_MAP.get(slug, {}).get("affiliate_url") or default_url
 
 TOOLS_BY_SLUG = {t[0]: t for t in TOOLS}
 CATS_BY_SLUG = {c["slug"]: c for c in CATEGORIES}
@@ -169,6 +185,7 @@ def footer_html(prefix: str = "./") -> str:
 
 def tool_card(t, prefix="./"):
     slug, name, cat, url, desc, pricing, feat, cmd = t
+    href = out_url(slug, url)
     f_cls = " featured" if feat else ""
     f_badge = '<span class="badge badge-gold">Featured</span>' if feat else ""
     return f"""<article class="card{f_cls}" data-cat="{cat}" data-text="{(name + ' ' + desc + ' ' + cat).lower()}">
@@ -180,7 +197,7 @@ def tool_card(t, prefix="./"):
   </div>
   <div style="display:flex;gap:8px;margin-top:8px;">
     <a class="btn btn-sky" href="{prefix}tool/{slug}.html">Setup &amp; Details</a>
-    <a class="btn btn-ghost" href="{url}" target="_blank" rel="noopener sponsored">Visit Official ↗</a>
+    <a class="btn btn-ghost" href="{href}" target="_blank" rel="noopener sponsored">Visit Official ↗</a>
   </div>
 </article>"""
 
@@ -321,7 +338,7 @@ def build():
       <label style="font-size:12px;color:var(--muted);">Quick Install / Endpoint</label>
       <code class="cmd">{cmd}</code>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
-        <a class="btn btn-sky" href="{url}" target="_blank" rel="noopener sponsored">Open Official Site / Docs ↗</a>
+        <a class="btn btn-sky" href="{out_url(slug, url)}" target="_blank" rel="noopener sponsored">Open Official Site / Docs ↗</a>
         <a class="btn btn-gold" href="../submit.html">Are you the maker? Verify &amp; Feature (£49)</a>
       </div>
     </div>
@@ -337,7 +354,7 @@ def build():
         rows = ""
         for s in slugs:
             tt = TOOLS_BY_SLUG[s]
-            rows += f"""<tr><td style="padding:10px;border-bottom:1px solid var(--border);"><strong><a href="../tool/{tt[0]}.html">{tt[1]}</a></strong></td><td style="padding:10px;border-bottom:1px solid var(--border);">{tt[5]}</td><td style="padding:10px;border-bottom:1px solid var(--border);">{tt[4]}</td><td style="padding:10px;border-bottom:1px solid var(--border);"><a class="btn btn-sky" href="{tt[3]}" target="_blank" rel="noopener sponsored">Visit ↗</a></td></tr>"""
+            rows += f"""<tr><td style="padding:10px;border-bottom:1px solid var(--border);"><strong><a href="../tool/{tt[0]}.html">{tt[1]}</a></strong></td><td style="padding:10px;border-bottom:1px solid var(--border);">{tt[5]}</td><td style="padding:10px;border-bottom:1px solid var(--border);">{tt[4]}</td><td style="padding:10px;border-bottom:1px solid var(--border);"><a class="btn btn-sky" href="{out_url(tt[0], tt[3])}" target="_blank" rel="noopener sponsored">Visit ↗</a></td></tr>"""
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": f"Side-by-side comparison of {title}."}
         t_short = title if len(title) <= 70 else title[:67].rsplit(" ", 1)[0]
         (DIST / "alternatives" / f"{slug}.html").write_text(f"""<!doctype html>

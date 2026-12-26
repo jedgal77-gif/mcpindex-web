@@ -191,8 +191,8 @@
   },
   "make-mcp": {
     "target_url": "https://www.make.com",
-    "affiliate_url": "",
-    "program_status": "DIRECT_READY_FOR_AFFILIATE_SWAP"
+    "affiliate_url": "https://www.make.com/en/register?pc=mcpindex",
+    "program_status": "LIVE_AFFILIATE"
   },
   "e2b-sandbox-mcp": {
     "target_url": "https://e2b.dev",
